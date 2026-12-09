@@ -21,3 +21,7 @@ Designed a fixed-tubesheet shell-and-tube heat exchanger to cool pasteurized app
 | Tube count | 12 |
 
 These are course-design calculations for the proposed exchanger.
+
+## CAD assembly drawing
+
+[View the original fixed-tubesheet heat exchanger assembly drawing (PDF)](heat-exchanger-assembly.pdf).
